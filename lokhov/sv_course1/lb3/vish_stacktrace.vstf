@@ -1,0 +1,34 @@
+# Current time Sat Apr 18 16:48:44 2026
+# ModelSim Stack Trace
+# Program = vish
+# Id = "6.5b"
+# Version = "2009.10"
+# Date = "Oct  1 2009"
+# Platform = win32pe
+
+Exception c0000005 has occurred at address 00432e86. Traceback:
+# 0    0x00432e86: '<unknown (@0x432e86)>'
+# 1    0x1000d52b: 'TclEvalObjvInternal + 0x24b'
+# 2    0x1002cad7: 'TclCompEvalObj + 0x637'
+# 3    0x1002c590: 'TclCompEvalObj + 0xf0'
+# 4    0x1000e159: 'Tcl_EvalObjEx + 0x59'
+# 5    0x1001adc2: 'Tcl_SwitchObjCmd + 0x3a2'
+# 6    0x1000d52b: 'TclEvalObjvInternal + 0x24b'
+# 7    0x1002cad7: 'TclCompEvalObj + 0x637'
+# 8    0x1002c590: 'TclCompEvalObj + 0xf0'
+# 9    0x1000e159: 'Tcl_EvalObjEx + 0x59'
+# 10   0x1001374d: 'Tcl_ForeachObjCmd + 0x40d'
+# 11   0x1000d52b: 'TclEvalObjvInternal + 0x24b'
+# 12   0x1002cad7: 'TclCompEvalObj + 0x637'
+# 13   0x1002c590: 'TclCompEvalObj + 0xf0'
+# 14   0x1000e159: 'Tcl_EvalObjEx + 0x59'
+# 15   0x1001adc2: 'Tcl_SwitchObjCmd + 0x3a2'
+# 16   0x1000d52b: 'TclEvalObjvInternal + 0x24b'
+# 17   0x1002cad7: 'TclCompEvalObj + 0x637'
+# 18   0x1002c590: 'TclCompEvalObj + 0xf0'
+# 19   0x1000e159: 'Tcl_EvalObjEx + 0x59'
+# 20   0x062a9390: 'Itcl_EvalMemberCode + 0x210'
+# 21   0x0edddf38: '<unknown (@0xedddf38)>'
+StackWalk failed 126
+# End of Stack Trace
+

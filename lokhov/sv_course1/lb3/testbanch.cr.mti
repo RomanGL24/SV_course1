@@ -1,0 +1,29 @@
+C:/vpk18_plis/lokhov/sv_course1/lb2/spi_slave_rx.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb2/spi_slave_rx.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module spi_slave_rx
+
+Top level modules:
+	spi_slave_rx
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb2/spi_counter.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb2/spi_counter.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module spi_counter
+
+Top level modules:
+	spi_counter
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb2/(spi_shift_register.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb2/(spi_shift_register.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module spi_shift_register
+
+Top level modules:
+	spi_shift_register
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb2/spi_edge_detector.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb2/spi_edge_detector.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module spi_edge_detector
+
+Top level modules:
+	spi_edge_detector
+
+} {} {}}

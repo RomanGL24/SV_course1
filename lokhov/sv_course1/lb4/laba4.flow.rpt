@@ -1,0 +1,118 @@
+Flow report for laba4
+Fri Jun 05 08:19:37 2026
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------------------+
+; Flow Summary                                                                      ;
++------------------------------------+----------------------------------------------+
+; Flow Status                        ; Successful - Fri Jun 05 08:19:37 2026        ;
+; Quartus II Version                 ; 9.1 Build 350 03/24/2010 SP 2 SJ Web Edition ;
+; Revision Name                      ; laba4                                        ;
+; Top-level Entity Name              ; top_module                                   ;
+; Family                             ; Cyclone IV E                                 ;
+; Device                             ; EP4CE22F17C6                                 ;
+; Timing Models                      ; Preliminary                                  ;
+; Met timing requirements            ; N/A                                          ;
+; Total logic elements               ; N/A until Partition Merge                    ;
+;     Total combinational functions  ; N/A until Partition Merge                    ;
+;     Dedicated logic registers      ; N/A until Partition Merge                    ;
+; Total registers                    ; N/A until Partition Merge                    ;
+; Total pins                         ; N/A until Partition Merge                    ;
+; Total virtual pins                 ; N/A until Partition Merge                    ;
+; Total memory bits                  ; N/A until Partition Merge                    ;
+; Embedded Multiplier 9-bit elements ; N/A until Partition Merge                    ;
+; Total PLLs                         ; N/A until Partition Merge                    ;
++------------------------------------+----------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 06/05/2026 08:19:37 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; laba4               ;
++-------------------+---------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                  ;
++------------------------------------+-----------------------------------------------+---------------+-------------+----------------+
+; Assignment Name                    ; Value                                         ; Default Value ; Entity Name ; Section Id     ;
++------------------------------------+-----------------------------------------------+---------------+-------------+----------------+
+; COMPILER_SIGNATURE_ID              ; 53625234664145.178063677719340                ; --            ; --          ; --             ;
+; IP_TOOL_NAME                       ; ALTPLL                                        ; --            ; --          ; --             ;
+; IP_TOOL_VERSION                    ; 9.1                                           ; --            ; --          ; --             ;
+; MAX_CORE_JUNCTION_TEMP             ; 85                                            ; --            ; --          ; --             ;
+; MIN_CORE_JUNCTION_TEMP             ; 0                                             ; --            ; --          ; --             ;
+; MISC_FILE                          ; pll_115_bb.v                                  ; --            ; --          ; --             ;
+; MISC_FILE                          ; pll_115.ppf                                   ; --            ; --          ; --             ;
+; MISC_FILE                          ; C:/vpk18_plis/lokhov/sv_course1/lb4/laba4.dpf ; --            ; --          ; --             ;
+; NOMINAL_CORE_SUPPLY_VOLTAGE        ; 1.2V                                          ; --            ; --          ; --             ;
+; PARTITION_COLOR                    ; 16764057                                      ; --            ; top_module  ; Top            ;
+; PARTITION_NETLIST_TYPE             ; SOURCE                                        ; --            ; top_module  ; Top            ;
+; TOP_LEVEL_ENTITY                   ; top_module                                    ; laba4         ; --          ; --             ;
+; USE_GENERATED_PHYSICAL_CONSTRAINTS ; Off                                           ; --            ; --          ; eda_blast_fpga ;
++------------------------------------+-----------------------------------------------+---------------+-------------+----------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                          ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name            ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Elaboration ; 00:00:00     ; 1.0                     ; 231 MB              ; 00:00:00                           ;
+; Total                  ; 00:00:00     ; --                      ; --                  ; 00:00:00                           ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++-----------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                         ;
++------------------------+------------------+---------------+------------+----------------+
+; Module Name            ; Machine Hostname ; OS Name       ; OS Version ; Processor type ;
++------------------------+------------------+---------------+------------+----------------+
+; Analysis & Elaboration ; DESKTOP-LMUJD68  ; Windows Vista ; 6.2        ; x86_64         ;
++------------------------+------------------+---------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off laba4 -c laba4 --analysis_and_elaboration
+
+
+

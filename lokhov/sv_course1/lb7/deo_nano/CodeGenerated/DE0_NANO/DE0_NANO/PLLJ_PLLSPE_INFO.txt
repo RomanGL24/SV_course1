@@ -1,0 +1,5 @@
+PLL_Name	altpla:u_altpla|altpll:altpll_component|altpla_altpll:auto_generated|pll1
+PLLJITTER	28
+PLLSPEmax	84
+PLLSPEmin	-53
+

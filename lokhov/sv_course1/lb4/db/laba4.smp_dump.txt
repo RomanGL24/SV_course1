@@ -1,0 +1,38 @@
+
+State Machine - |top_module|mili_morze:u_morse|state
+Name state.WORD_PAUZ state.V_PAUSE4 state.V_DASH state.V_PAUSE3 state.V_DOT3 state.V_PAUSE2 state.V_DOT2 state.V_DOT1 state.PAUSE_U_V state.U_PAUSE3 state.U_DASH state.U_PAUSE2 state.U_DOT2 state.U_DOT1 state.PAUSE_J_U state.J_DASH3 state.J_PAUSE3 state.J_DASH2 state.J_PAUSE2 state.J_DASH1 state.J_PAUSE1 state.J_DOT state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.J_DOT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.J_PAUSE1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.J_DASH1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.J_PAUSE2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.J_DASH2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.J_PAUSE3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.J_DASH3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.PAUSE_J_U 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.U_DOT1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.U_DOT2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.U_PAUSE2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.U_DASH 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.U_PAUSE3 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.PAUSE_U_V 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_DOT1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_DOT2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_PAUSE2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_DOT3 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_PAUSE3 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_DASH 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.V_PAUSE4 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.WORD_PAUZ 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |top_module|mure_automate:u_fixed|state
+Name state.S7 state.S6 state.S5 state.S4 state.S3 state.S2 state.S1 state.S0 state.S8 
+state.S0 0 0 0 0 0 0 0 0 0 
+state.S1 0 0 0 0 0 0 1 1 0 
+state.S2 0 0 0 0 0 1 0 1 0 
+state.S3 0 0 0 0 1 0 0 1 0 
+state.S4 0 0 0 1 0 0 0 1 0 
+state.S5 0 0 1 0 0 0 0 1 0 
+state.S6 0 1 0 0 0 0 0 1 0 
+state.S7 1 0 0 0 0 0 0 1 0 
+state.S8 0 0 0 0 0 0 0 1 1 

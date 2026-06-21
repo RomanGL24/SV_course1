@@ -1,0 +1,665 @@
+<mxfile host="app.diagrams.net" modified="2026-06-20T00:00:00.000Z" agent="5.0" etag="xxx" version="21.0.0" type="device">
+  <diagram id="principle_electrical" name="Principle Scheme (Electrical)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- ==================== ЗАГОЛОВОК ==================== -->
+        <mxCell id="title" value="ПРИНЦИПИАЛЬНАЯ СХЕМА (транзисторная реализация)&#xa;y = (a+b)·(c+d)·(c+a) + (d+a)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="350" y="10" width="500" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== ВХОДНЫЕ СИГНАЛЫ ==================== -->
+        <mxCell id="in_a_label" value="a" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="120" width="30" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="in_b_label" value="b" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="170" width="30" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="in_c_label" value="c" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="220" width="30" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="in_d_label" value="d" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="270" width="30" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== ШИНЫ ПИТАНИЯ ==================== -->
+        <!-- VDD шина -->
+        <mxCell id="vdd_bus" value="VDD" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="480" y="30" width="40" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="vdd_line" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="70" as="sourcePoint"/>
+            <mxPoint x="1400" y="70" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- GND шина -->
+        <mxCell id="gnd_label" value="GND" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="480" y="850" width="40" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="gnd_line" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="850" as="sourcePoint"/>
+            <mxPoint x="1400" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== БЛОК OR1 (a+b) ==================== -->
+        <mxCell id="or1_box" value="OR1 (a+b)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F3FF;strokeColor=#0066CC;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="90" width="180" height="130" as="geometry"/>
+        </mxCell>
+
+        <!-- p-канальные транзисторы OR1 -->
+        <mxCell id="p1_or1" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="160" y="110" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1_or1_label" value="T1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="160" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p2_or1" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="200" y="110" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2_or1_label" value="T2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="160" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <!-- Точка соединения p-транзисторов -->
+        <mxCell id="or1_p_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="165" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- n-канальные транзисторы OR1 -->
+        <mxCell id="n1_or1" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="160" y="175" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1_or1_label" value="T3" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="165" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n2_or1" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="200" y="175" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2_or1_label" value="T4" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="165" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <!-- Точка соединения n-транзисторов -->
+        <mxCell id="or1_n_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="230" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- Выход OR1 -->
+        <mxCell id="or1_out_point" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="285" y="160" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="or1_out_label" value="(a+b)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="290" y="150" width="40" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Соединения OR1 -->
+        <mxCell id="or1_vdd_to_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="70" as="sourcePoint"/>
+            <mxPoint x="180" y="105" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or1_p_to_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="160" as="sourcePoint"/>
+            <mxPoint x="285" y="160" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or1_out_to_n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="160" as="sourcePoint"/>
+            <mxPoint x="191" y="175" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or1_n_to_gnd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="230" as="sourcePoint"/>
+            <mxPoint x="180" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Входы OR1 -->
+        <mxCell id="or1_a_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="130" as="sourcePoint"/>
+            <mxPoint x="165" y="130" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or1_b_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="180" as="sourcePoint"/>
+            <mxPoint x="205" y="180" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== БЛОК OR2 (c+d) ==================== -->
+        <mxCell id="or2_box" value="OR2 (c+d)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F3FF;strokeColor=#0066CC;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="280" width="180" height="130" as="geometry"/>
+        </mxCell>
+
+        <!-- p-канальные транзисторы OR2 -->
+        <mxCell id="p3_or2" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="160" y="300" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3_or2_label" value="T5" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="350" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p4_or2" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="200" y="300" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4_or2_label" value="T6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="350" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or2_p_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="355" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- n-канальные транзисторы OR2 -->
+        <mxCell id="n3_or2" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="160" y="365" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3_or2_label" value="T7" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="355" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n4_or2" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="200" y="365" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n4_or2_label" value="T8" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="355" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or2_n_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="420" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- Выход OR2 -->
+        <mxCell id="or2_out_point" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="285" y="350" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="or2_out_label" value="(c+d)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="290" y="340" width="40" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Соединения OR2 -->
+        <mxCell id="or2_vdd_to_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="70" as="sourcePoint"/>
+            <mxPoint x="180" y="295" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or2_p_to_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="350" as="sourcePoint"/>
+            <mxPoint x="285" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or2_out_to_n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="350" as="sourcePoint"/>
+            <mxPoint x="191" y="365" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or2_n_to_gnd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="420" as="sourcePoint"/>
+            <mxPoint x="180" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Входы OR2 -->
+        <mxCell id="or2_c_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="230" as="sourcePoint"/>
+            <mxPoint x="165" y="320" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or2_d_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="280" as="sourcePoint"/>
+            <mxPoint x="205" y="370" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== БЛОК OR3 (c+a) ==================== -->
+        <mxCell id="or3_box" value="OR3 (c+a)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F3FF;strokeColor=#0066CC;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="470" width="180" height="130" as="geometry"/>
+        </mxCell>
+
+        <!-- p-канальные транзисторы OR3 -->
+        <mxCell id="p5_or3" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="160" y="490" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5_or3_label" value="T9" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="540" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p6_or3" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="200" y="490" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p6_or3_label" value="T10" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="540" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or3_p_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="545" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- n-канальные транзисторы OR3 -->
+        <mxCell id="n5_or3" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="160" y="555" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n5_or3_label" value="T11" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="545" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n6_or3" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="200" y="555" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n6_or3_label" value="T12" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="545" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or3_n_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="610" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- Выход OR3 -->
+        <mxCell id="or3_out_point" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="285" y="540" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="or3_out_label" value="(c+a)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="290" y="530" width="40" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Соединения OR3 -->
+        <mxCell id="or3_vdd_to_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="70" as="sourcePoint"/>
+            <mxPoint x="180" y="485" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or3_p_to_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="540" as="sourcePoint"/>
+            <mxPoint x="285" y="540" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or3_out_to_n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="540" as="sourcePoint"/>
+            <mxPoint x="191" y="555" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or3_n_to_gnd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="610" as="sourcePoint"/>
+            <mxPoint x="180" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Входы OR3 -->
+        <mxCell id="or3_c_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="230" as="sourcePoint"/>
+            <mxPoint x="165" y="510" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or3_a_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="120" as="sourcePoint"/>
+            <mxPoint x="205" y="560" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== БЛОК OR4 (d+a) ==================== -->
+        <mxCell id="or4_box" value="OR4 (d+a)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F3FF;strokeColor=#0066CC;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="660" width="180" height="130" as="geometry"/>
+        </mxCell>
+
+        <!-- p-канальные транзисторы OR4 -->
+        <mxCell id="p7_or4" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="160" y="680" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p7_or4_label" value="T13" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="730" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p8_or4" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="200" y="680" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p8_or4_label" value="T14" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="730" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or4_p_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="735" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- n-канальные транзисторы OR4 -->
+        <mxCell id="n7_or4" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="160" y="745" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n7_or4_label" value="T15" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="160" y="735" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n8_or4" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="200" y="745" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n8_or4_label" value="T16" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="735" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or4_n_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="188" y="800" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- Выход OR4 -->
+        <mxCell id="or4_out_point" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="285" y="730" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="or4_out_label" value="(d+a)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="290" y="720" width="40" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Соединения OR4 -->
+        <mxCell id="or4_vdd_to_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="70" as="sourcePoint"/>
+            <mxPoint x="180" y="675" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or4_p_to_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="730" as="sourcePoint"/>
+            <mxPoint x="285" y="730" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or4_out_to_n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="730" as="sourcePoint"/>
+            <mxPoint x="191" y="745" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or4_n_to_gnd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="800" as="sourcePoint"/>
+            <mxPoint x="180" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Входы OR4 -->
+        <mxCell id="or4_d_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="270" as="sourcePoint"/>
+            <mxPoint x="165" y="700" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or4_a_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="120" as="sourcePoint"/>
+            <mxPoint x="205" y="750" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== БЛОК AND3 (3 входа) ==================== -->
+        <mxCell id="and3_box" value="AND3 (3 входа)&#xa;P = (a+b)·(c+d)·(c+a)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E6;strokeColor=#CC6600;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="420" y="200" width="220" height="180" as="geometry"/>
+        </mxCell>
+
+        <!-- p-канальные транзисторы AND3 (последовательно) -->
+        <mxCell id="p9_and3" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#CC6600;fillColor=#FFCC99;" vertex="1" parent="1">
+          <mxGeometry x="480" y="220" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="p9_and3_label" value="T17" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="480" y="260" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p10_and3" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#CC6600;fillColor=#FFCC99;" vertex="1" parent="1">
+          <mxGeometry x="480" y="270" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="p10_and3_label" value="T18" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="480" y="310" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p11_and3" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#CC6600;fillColor=#FFCC99;" vertex="1" parent="1">
+          <mxGeometry x="480" y="320" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="p11_and3_label" value="T19" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="480" y="360" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <!-- Точки соединения p-транзисторов AND3 -->
+        <mxCell id="and3_p1_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="490" y="265" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="and3_p2_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="490" y="315" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="and3_p3_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="490" y="365" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- n-канальные транзисторы AND3 (параллельно) -->
+        <mxCell id="n9_and3" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#CC6600;fillColor=#FFEECC;" vertex="1" parent="1">
+          <mxGeometry x="530" y="230" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n9_and3_label" value="T20" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="530" y="220" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n10_and3" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#CC6600;fillColor=#FFEECC;" vertex="1" parent="1">
+          <mxGeometry x="580" y="230" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n10_and3_label" value="T21" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="580" y="220" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n11_and3" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#CC6600;fillColor=#FFEECC;" vertex="1" parent="1">
+          <mxGeometry x="530" y="290" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n11_and3_label" value="T22" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="530" y="280" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <!-- Точка соединения n-транзисторов AND3 -->
+        <mxCell id="and3_n_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="560" y="390" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- Выход AND3 -->
+        <mxCell id="and3_out_point" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="645" y="290" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="and3_out_label" value="P" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="650" y="280" width="20" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Соединения AND3 -->
+        <mxCell id="and3_vdd_to_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="70" as="sourcePoint"/>
+            <mxPoint x="500" y="215" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="and3_p_to_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="360" as="sourcePoint"/>
+            <mxPoint x="645" y="290" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="and3_out_to_n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="290" as="sourcePoint"/>
+            <mxPoint x="560" y="230" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="and3_n_to_gnd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="390" as="sourcePoint"/>
+            <mxPoint x="500" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Входы AND3 от OR1, OR2, OR3 -->
+        <mxCell id="and3_in1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="160" as="sourcePoint"/>
+            <mxPoint x="485" y="240" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="and3_in2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="350" as="sourcePoint"/>
+            <mxPoint x="485" y="290" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="and3_in3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="540" as="sourcePoint"/>
+            <mxPoint x="485" y="340" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== БЛОК OR5 (выходной) ==================== -->
+        <mxCell id="or5_box" value="OR5&#xa;y = P + (d+a)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F3FF;strokeColor=#0066CC;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="750" y="300" width="180" height="130" as="geometry"/>
+        </mxCell>
+
+        <!-- p-канальные транзисторы OR5 -->
+        <mxCell id="p12_or5" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="810" y="320" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p12_or5_label" value="T23" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="810" y="370" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p13_or5" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="850" y="320" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p13_or5_label" value="T24" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="850" y="370" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or5_p_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="838" y="375" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- n-канальные транзисторы OR5 -->
+        <mxCell id="n12_or5" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="810" y="385" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n12_or5_label" value="T25" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="810" y="375" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n13_or5" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#0066CC;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="850" y="385" width="40" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n13_or5_label" value="T26" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="850" y="375" width="40" height="15" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="or5_n_out" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="838" y="440" width="6" height="6" as="geometry"/>
+        </mxCell>
+
+        <!-- Выход y -->
+        <mxCell id="y_out_point" style="ellipse;shape=ellipse;html=1;strokeColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="945" y="365" width="8" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="y_out_label" value="y" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;strokeColor=#FF0000;" vertex="1" parent="1">
+          <mxGeometry x="950" y="355" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Соединения OR5 -->
+        <mxCell id="or5_vdd_to_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="830" y="70" as="sourcePoint"/>
+            <mxPoint x="830" y="315" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or5_p_to_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="840" y="365" as="sourcePoint"/>
+            <mxPoint x="945" y="365" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or5_out_to_n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="945" y="365" as="sourcePoint"/>
+            <mxPoint x="841" y="385" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or5_n_to_gnd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="841" y="440" as="sourcePoint"/>
+            <mxPoint x="830" y="850" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Входы OR5 -->
+        <mxCell id="or5_in_p" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="290" as="sourcePoint"/>
+            <mxPoint x="815" y="340" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="or5_in_da" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="730" as="sourcePoint"/>
+            <mxPoint x="855" y="390" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== ЛЕГЕНДА ==================== -->
+        <mxCell id="legend_box" value="УСЛОВНЫЕ ОБОЗНАЧЕНИЯ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;strokeWidth=2;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1000" y="80" width="250" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend_pmos" style="shape=pmos;direction=south;html=1;fontSize=10;fontStyle=1;strokeColor=#000000;fillColor=#FF9999;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="120" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_pmos_text" value="p-канальный MOSFET" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="1060" y="125" width="160" height="20" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend_nmos" style="shape=nmos;direction=north;html=1;fontSize=10;fontStyle=1;strokeColor=#000000;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="165" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_nmos_text" value="n-канальный MOSFET" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="1060" y="170" width="160" height="20" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend_vdd" value="─────── VDD (+5V)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontColor=#FF0000;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="210" width="160" height="20" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend_gnd" value="─────── GND (0V)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="235" width="160" height="20" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend_signal" value="─────── Сигналы" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontColor=#0000FF;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="255" width="160" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== ПОЯСНЕНИЕ ==================== -->
+        <mxCell id="note_box" value="ПОЯСНЕНИЕ:&#xa;OR1, OR2, OR3, OR4 - элементы ИЛИ (2 входа)&#xa;AND3 - элемент И (3 входа)&#xa;OR5 - элемент ИЛИ (2 входа)&#xa;Транзисторы T1-T26 образуют полную схему" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFCC;strokeColor=#CCCC00;strokeWidth=1;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="320" width="250" height="110" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

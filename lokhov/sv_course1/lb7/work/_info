@@ -1,0 +1,62 @@
+m255
+K3
+13
+cModel Technology
+dC:\altera\91sp2\modelsim_ase\examples
+vfifo
+Z0 Mx1 6 sv_std 3 std
+Z1 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+IjD40`OdihSkNS1g<XUVn41
+V99Jz07oA0zXz?hJ2LVWVH1
+S1
+Z2 dC:\vpk18_plis\lokhov\sv_course1\lb7
+w1781622148
+8C:/vpk18_plis/lokhov/sv_course1/lb7/fifo.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb7/fifo.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 !s102 -nocovercells
+Z5 o-work work -sv -nocovercells -O0
+!s100 >oimThZE9UffSjYnn<VO53
+!s85 0
+!s101 -O0
+vram
+Z6 Mx1 6 sv_std 3 std
+R1
+!s100 a`im>fDA8k<nc6`RZ2jH^2
+I0>DKV0eC7RO^UVQVa_RTm2
+V3257V27Yz0JEKLS6<_]ZI2
+S1
+R2
+w1781622858
+8C:/vpk18_plis/lokhov/sv_course1/lb7/ram.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb7/ram.sv
+L0 1
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4
+R5
+vtop_lr7
+R6
+R1
+IaObkd18k`]?9Vhz3V3X`i3
+VCN>[0zFegn]78Ra5md`V62
+S1
+R2
+w1781954623
+8C:/vpk18_plis/lokhov/sv_course1/lb7/top_lr7_with_arifmetic.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb7/top_lr7_with_arifmetic.sv
+L0 1
+R3
+r1
+31
+R5
+R4
+!s100 azC8>dOQ=Z^fm5fegBfL<2
+!s85 0
+!s101 -O0

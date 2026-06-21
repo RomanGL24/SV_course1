@@ -1,0 +1,32 @@
+C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv {0 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module tb_logic_func
+** Error: C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv(41): 'i' is an invalid type in Generate loop '(null)'. Must be a genvar.
+** Error: C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv(43): near "=": syntax error, unexpected '=', expecting "IDENTIFIER" or "TYPE_IDENTIFIER" or '#' or '('
+** Error: C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv(56): near "$display": syntax error, unexpected "SYSTEM_IDENTIFIER"
+** Error: C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv(60): near "$display": syntax error, unexpected "SYSTEM_IDENTIFIER"
+** Error: C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv(63): near "=": syntax error, unexpected '=', expecting "IDENTIFIER" or "TYPE_IDENTIFIER" or '#' or '('
+** Error: C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv(72): near "$display": syntax error, unexpected "SYSTEM_IDENTIFIER"
+
+} {4.0 10.0} {}} C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_top_level.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_top_level.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module tb_top_level
+
+Top level modules:
+	tb_top_level
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb1/rtl/logic_func.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb1/rtl/logic_func.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module logic_func
+
+Top level modules:
+	logic_func
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb1/rtl/top_level.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb1/rtl/top_level.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module top_level
+
+Top level modules:
+	top_level
+
+} {} {}}

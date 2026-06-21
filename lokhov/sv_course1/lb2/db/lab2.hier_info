@@ -1,0 +1,98 @@
+|spi_slave_rx
+i_clk => i_clk.IN3
+i_rst => i_rst.IN3
+i_ssn => i_ssn.IN1
+i_sck => i_sck.IN1
+i_mosi => i_mosi.IN1
+o_rx_data[0] <= o_rx_data[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[1] <= o_rx_data[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[2] <= o_rx_data[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[3] <= o_rx_data[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[4] <= o_rx_data[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[5] <= o_rx_data[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[6] <= o_rx_data[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[7] <= o_rx_data[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[8] <= o_rx_data[8]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[9] <= o_rx_data[9]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_data[10] <= o_rx_data[10]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+o_rx_valid <= o_rx_valid~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|spi_slave_rx|spi_edge_detector:edge_detector_inst
+i_clk => sck_ff.CLK
+i_rst => sck_ff.OUTPUTSELECT
+i_sck => sck_ff.DATAA
+i_sck => o_edge.IN1
+o_edge <= o_edge.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|spi_slave_rx|spi_shift_register:shift_reg_inst
+i_clk => shift_reg[0].CLK
+i_clk => shift_reg[1].CLK
+i_clk => shift_reg[2].CLK
+i_clk => shift_reg[3].CLK
+i_clk => shift_reg[4].CLK
+i_clk => shift_reg[5].CLK
+i_clk => shift_reg[6].CLK
+i_clk => shift_reg[7].CLK
+i_clk => shift_reg[8].CLK
+i_clk => shift_reg[9].CLK
+i_clk => shift_reg[10].CLK
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_rst => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_shift_en => shift_reg.OUTPUTSELECT
+i_mosi => shift_reg.DATAB
+o_data[0] <= shift_reg[0].DB_MAX_OUTPUT_PORT_TYPE
+o_data[1] <= shift_reg[1].DB_MAX_OUTPUT_PORT_TYPE
+o_data[2] <= shift_reg[2].DB_MAX_OUTPUT_PORT_TYPE
+o_data[3] <= shift_reg[3].DB_MAX_OUTPUT_PORT_TYPE
+o_data[4] <= shift_reg[4].DB_MAX_OUTPUT_PORT_TYPE
+o_data[5] <= shift_reg[5].DB_MAX_OUTPUT_PORT_TYPE
+o_data[6] <= shift_reg[6].DB_MAX_OUTPUT_PORT_TYPE
+o_data[7] <= shift_reg[7].DB_MAX_OUTPUT_PORT_TYPE
+o_data[8] <= shift_reg[8].DB_MAX_OUTPUT_PORT_TYPE
+o_data[9] <= shift_reg[9].DB_MAX_OUTPUT_PORT_TYPE
+o_data[10] <= shift_reg[10].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|spi_slave_rx|spi_counter:bit_counter_inst
+i_clk => o_word_ready~reg0.CLK
+i_clk => count[0].CLK
+i_clk => count[1].CLK
+i_clk => count[2].CLK
+i_clk => count[3].CLK
+i_rst => count.OUTPUTSELECT
+i_rst => count.OUTPUTSELECT
+i_rst => count.OUTPUTSELECT
+i_rst => count.OUTPUTSELECT
+i_shift_en => count.OUTPUTSELECT
+i_shift_en => count.OUTPUTSELECT
+i_shift_en => count.OUTPUTSELECT
+i_shift_en => count.OUTPUTSELECT
+i_shift_en => word_ready.IN1
+i_ssn => count.OUTPUTSELECT
+i_ssn => count.OUTPUTSELECT
+i_ssn => count.OUTPUTSELECT
+i_ssn => count.OUTPUTSELECT
+o_word_ready <= o_word_ready~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

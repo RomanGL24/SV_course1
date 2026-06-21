@@ -1,0 +1,13 @@
+|function_with_register
+i_clk => y_reg.CLK
+i_clk => d_reg.CLK
+i_clk => c_reg.CLK
+i_clk => b_reg.CLK
+i_clk => a_reg.CLK
+a => a_reg.DATAIN
+b => b_reg.DATAIN
+c => c_reg.DATAIN
+d => d_reg.DATAIN
+y <= y_reg.DB_MAX_OUTPUT_PORT_TYPE
+
+

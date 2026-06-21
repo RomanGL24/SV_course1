@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+dC:\altera\91sp2\modelsim_ase\examples
+vlogic_func
+Z0 Mx1 6 sv_std 3 std
+Z1 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+IWFm6j2@7ZTCKn?ECzB7<:3
+V0f3[ijiB1L4[G67Df:Wmz3
+S1
+Z2 dC:\vpk18_plis\lokhov\sv_course1
+w1776482399
+8C:/vpk18_plis/lokhov/sv_course1/lb1/rtl/logic_func.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb1/rtl/logic_func.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 !s102 -nocovercells
+Z5 o-work work -sv -nocovercells -O0
+!s100 kQfOTQSSH>6mER5>G9@@T1
+!s85 0
+!s101 -O0
+vtb_logic_func
+Z6 Mx1 6 sv_std 3 std
+R1
+I[h?j0?AKVkGJ2ZDbDo=Q73
+VQXd0@bMJ=HZ3??1SgJiH;0
+S1
+R2
+w1776487458
+8C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_logic_func.sv
+L0 4
+R3
+r1
+31
+R4
+R5
+!s100 `HHD7GHLG`HP`4nlLA0242
+!s85 0
+!s101 -O0
+vtb_top_level
+R6
+R1
+!s100 ^miCT=o_iMO[cKC:egizZ2
+IhW<WCQF7Blf`fRk9VX3=W3
+VOIV8gYP?jWFfJ]2j`ZaSR0
+S1
+R2
+w1776486753
+8C:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_top_level.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb1/testbanch/tb_top_level.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4
+R5
+vtop_level
+R6
+R1
+I76PJWek?m8a<9d6SDfU6E0
+V8Y45Q?;7SjA?c3YUG2EPe1
+S1
+R2
+w1776482585
+8C:/vpk18_plis/lokhov/sv_course1/lb1/rtl/top_level.sv
+FC:/vpk18_plis/lokhov/sv_course1/lb1/rtl/top_level.sv
+L0 1
+R3
+r1
+31
+R4
+R5
+!s100 IU7iJ8LOXh3ijU0nD[BfJ3
+!s85 0
+!s101 -O0

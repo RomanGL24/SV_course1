@@ -1,0 +1,1 @@
+create_clock -name main_clk -period 1.000 [get_ports i_clk]

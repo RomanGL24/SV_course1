@@ -1,0 +1,207 @@
+Design Assistant report for lab2
+Sat May 23 09:15:04 2026
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Design Assistant Summary
+  3. Design Assistant Settings
+  4. Information only Violations
+  5. Design Assistant Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------+
+; Design Assistant Summary                                                ;
++-----------------------------------+-------------------------------------+
+; Design Assistant Status           ; Analyzed - Sat May 23 09:15:04 2026 ;
+; Revision Name                     ; lab2                                ;
+; Top-level Entity Name             ; spi_slave_rx                        ;
+; Family                            ; Cyclone IV E                        ;
+; Total Critical Violations         ; 0                                   ;
+; Total High Violations             ; 0                                   ;
+; Total Medium Violations           ; 0                                   ;
+; Total Information only Violations ; 50                                  ;
+; - Rule T102                       ; 50                                  ;
++-----------------------------------+-------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Design Assistant Settings                                                                                                                                                                                                                                                                                  ;
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------+----+
+; Option                                                                                                                                                                                                                                                                               ; Setting        ; To ;
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------+----+
+; Design Assistant mode                                                                                                                                                                                                                                                                ; Post-Synthesis ;    ;
+; Threshold value for clock net not mapped to clock spines rule                                                                                                                                                                                                                        ; 25             ;    ;
+; Minimum number of clock port feed by gated clocks                                                                                                                                                                                                                                    ; 30             ;    ;
+; Minimum number of node fan-out                                                                                                                                                                                                                                                       ; 30             ;    ;
+; Maximum number of nodes to report                                                                                                                                                                                                                                                    ; 50             ;    ;
+; Rule C101: Gated clock should be implemented according to the Altera standard scheme                                                                                                                                                                                                 ; On             ;    ;
+; Rule C102: Logic cell should not be used to generate an inverted clock signal                                                                                                                                                                                                        ; On             ;    ;
+; Rule C103: Gated clock does not feed at least a pre-defined number of clock ports to effectively save power                                                                                                                                                                          ; On             ;    ;
+; Rule C104: Clock signal source should drive only clock input ports                                                                                                                                                                                                                   ; On             ;    ;
+; Rule C105: Clock signal should be a global signal (Rule applies during post-fitting analysis. This rule applies during both post-fitting analysis and post-synthesis analysis if the design targets a MAX 3000 or MAX 7000 device. For more information, see the Help for the rule.) ; On             ;    ;
+; Rule C106: Clock signal source should not drive registers triggered by different clock edges                                                                                                                                                                                         ; On             ;    ;
+; Rule R101: Combinational logic used as a reset signal should be synchronized                                                                                                                                                                                                         ; On             ;    ;
+; Rule R102: External reset signals should be synchronized using two cascaded registers                                                                                                                                                                                                ; On             ;    ;
+; Rule R103: External reset signal should be correctly synchronized                                                                                                                                                                                                                    ; On             ;    ;
+; Rule R104: The reset signal that is generated in one clock domain and used in another clock domain should be correctly synchronized                                                                                                                                                  ; On             ;    ;
+; Rule R105: The reset signal that is generated in one clock domain and used in another clock domain should be synchronized                                                                                                                                                            ; On             ;    ;
+; Rule T101: Nodes with more than the specified number of fan-outs                                                                                                                                                                                                                     ; On             ;    ;
+; Rule T102: Top nodes with the highest number of fan-outs                                                                                                                                                                                                                             ; On             ;    ;
+; Rule A101: Design should not contain combinational loops                                                                                                                                                                                                                             ; On             ;    ;
+; Rule A102: Register output should not drive its own control signal directly or through combinational logic                                                                                                                                                                           ; On             ;    ;
+; Rule A103: Design should not contain delay chains                                                                                                                                                                                                                                    ; On             ;    ;
+; Rule A104: Design should not contain ripple clock structures                                                                                                                                                                                                                         ; On             ;    ;
+; Rule A105: Pulses should not be implemented asynchronously                                                                                                                                                                                                                           ; On             ;    ;
+; Rule A106: Multiple pulses should not be generated in design                                                                                                                                                                                                                         ; On             ;    ;
+; Rule A107: Design should not contain SR latches                                                                                                                                                                                                                                      ; On             ;    ;
+; Rule A108: Design should not contain latches                                                                                                                                                                                                                                         ; On             ;    ;
+; Rule S101: Output enable and input of the same tri-state node should not be driven by same signal source                                                                                                                                                                             ; On             ;    ;
+; Rule S102: Synchronous port and asynchronous port of the same register should not be driven by the same signal source                                                                                                                                                                ; On             ;    ;
+; Rule S103: More than one asynchronous port of a register should not be driven by the same signal source                                                                                                                                                                              ; On             ;    ;
+; Rule S104: Clock port and any other port of a register should not be driven by the same signal source                                                                                                                                                                                ; On             ;    ;
+; Rule D101: Data bits are not synchronized when transferred between asynchronous clock domains                                                                                                                                                                                        ; On             ;    ;
+; Rule D102: Multiple data bits that are transferred across asynchronous clock domains are synchronized, but not all bits may be aligned in the receiving clock domain                                                                                                                 ; On             ;    ;
+; Rule D103: Data bits are not correctly synchronized when transferred between asynchronous clock domains                                                                                                                                                                              ; On             ;    ;
+; Rule M101: Data bits are not synchronized when transferred to the state machine of asynchronous clock domains                                                                                                                                                                        ; Off            ;    ;
+; Rule M102: No reset signal defined to initialize the state machine                                                                                                                                                                                                                   ; Off            ;    ;
+; Rule M103: State machine should not contain an unreachable state                                                                                                                                                                                                                     ; Off            ;    ;
+; Rule M104: State machine should not contain a deadlock state                                                                                                                                                                                                                         ; Off            ;    ;
+; Rule M105: State machine should not contain a dead transition                                                                                                                                                                                                                        ; Off            ;    ;
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------+----+
+
+
++-----------------------------------------------------------------------------------------------------------------------+
+; Information only Violations                                                                                           ;
++----------------------------------------------------------+--------------------------------------------------+---------+
+; Rule name                                                ; Name                                             ; Fan-Out ;
++----------------------------------------------------------+--------------------------------------------------+---------+
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[0]~1                                   ; 11      ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[0]~1 ; 11      ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count[0]            ; 5       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|o_word_ready~0      ; 5       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_edge_detector:edge_detector_inst|sck_ff      ; 4       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count[0]~2          ; 4       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count[1]            ; 4       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count[2]            ; 3       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~4                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~0                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~6                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~10                                     ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~2                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count[3]            ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~3                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~5                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count[0]~0          ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~7                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~8                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data~9                                      ; 2       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[1]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[3]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; i_clk                                            ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count~5             ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[0]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; i_ssn                                            ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[2]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; i_mosi                                           ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[4]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[2]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count~1             ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[1]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg~0    ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[4]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; i_rst                                            ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; i_sck                                            ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_edge_detector:edge_detector_inst|sck_ff~0    ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[3]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[5]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[5]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count~3             ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|count~4             ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[6]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[7]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[0]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[7]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[8]~reg0                                ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_counter:bit_counter_inst|Add0~0              ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; spi_shift_register:shift_reg_inst|shift_reg[8]   ; 1       ;
+; Rule T102: Top nodes with the highest number of fan-outs ; o_rx_data[9]~reg0                                ; 1       ;
++----------------------------------------------------------+--------------------------------------------------+---------+
+
+
++---------------------------+
+; Design Assistant Messages ;
++---------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Design Assistant
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Processing started: Sat May 23 09:15:03 2026
+Info: Command: quartus_drc --read_settings_files=on --write_settings_files=off lab2 -c lab2
+Info: Automatically selected device EP4CE6E22C6 for design lab2
+Critical Warning: Synopsys Design Constraints File file not found: 'lab2.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info: No user constrained base clocks found in the design
+Info: No user constrained clock uncertainty found in the design. Calling "derive_clock_uncertainty"
+Info: The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info: (Information) Rule T102: Top nodes with the highest number of fan-outs. (Value defined:50). Found 50 node(s) with highest fan-out.
+    Info: Node  "o_rx_data[0]~1"
+    Info: Node  "spi_shift_register:shift_reg_inst|shift_reg[0]~1"
+    Info: Node  "spi_counter:bit_counter_inst|count[0]"
+    Info: Node  "spi_counter:bit_counter_inst|o_word_ready~0"
+    Info: Node  "spi_edge_detector:edge_detector_inst|sck_ff"
+    Info: Node  "spi_counter:bit_counter_inst|count[0]~2"
+    Info: Node  "spi_counter:bit_counter_inst|count[1]"
+    Info: Node  "spi_counter:bit_counter_inst|count[2]"
+    Info: Node  "o_rx_data~4"
+    Info: Node  "o_rx_data~0"
+    Info: Node  "o_rx_data~6"
+    Info: Node  "o_rx_data~10"
+    Info: Node  "o_rx_data~2"
+    Info: Node  "spi_counter:bit_counter_inst|count[3]"
+    Info: Node  "o_rx_data~3"
+    Info: Node  "o_rx_data~5"
+    Info: Node  "spi_counter:bit_counter_inst|count[0]~0"
+    Info: Node  "o_rx_data~7"
+    Info: Node  "o_rx_data~8"
+    Info: Node  "o_rx_data~9"
+    Info: Node  "spi_shift_register:shift_reg_inst|shift_reg[1]"
+    Info: Node  "spi_shift_register:shift_reg_inst|shift_reg[3]"
+    Info: Node  "i_clk"
+    Info: Node  "spi_counter:bit_counter_inst|count~5"
+    Info: Node  "spi_shift_register:shift_reg_inst|shift_reg[0]"
+    Info: Node  "i_ssn"
+    Info: Node  "spi_shift_register:shift_reg_inst|shift_reg[2]"
+    Info: Node  "i_mosi"
+    Info: Node  "spi_shift_register:shift_reg_inst|shift_reg[4]"
+    Info: Node  "o_rx_data[2]~reg0"
+    Info: Truncated list of Design Assistant messages to 30 messages. Go to sections under Design Assistant section of Compilation Report for complete lists of Design Assistant messages generated.
+Info: Design Assistant information: finished post-synthesis analysis of current design -- generated 50 information messages and 0 warning messages
+Info: Quartus II Design Assistant was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 222 megabytes
+    Info: Processing ended: Sat May 23 09:15:04 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

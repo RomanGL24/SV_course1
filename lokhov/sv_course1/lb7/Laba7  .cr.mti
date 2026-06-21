@@ -1,0 +1,22 @@
+C:/vpk18_plis/lokhov/sv_course1/lb7/ram.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb7/ram.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ram
+
+Top level modules:
+	ram
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb7/fifo.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb7/fifo.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module fifo
+
+Top level modules:
+	fifo
+
+} {} {}} C:/vpk18_plis/lokhov/sv_course1/lb7/top_lr7_with_arifmetic.sv {1 {vlog -work work -sv -nocovercells C:/vpk18_plis/lokhov/sv_course1/lb7/top_lr7_with_arifmetic.sv
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module top_lr7
+
+Top level modules:
+	top_lr7
+
+} {} {}}

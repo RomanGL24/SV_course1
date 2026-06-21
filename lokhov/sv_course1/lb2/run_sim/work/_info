@@ -1,0 +1,95 @@
+m255
+K3
+13
+cModel Technology
+dC:\vpk18_plis\lokhov\sv_course1\lb2\run.sim
+vspi_counter
+Z0 Mx1 6 sv_std 3 std
+Z1 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+I>21U@Ld=kQ<hIn4=F^Mz52
+VUh4YQ^DiQG70H]3KCg[X11
+S1
+Z2 dC:\vpk18_plis\lokhov\sv_course1\lb2\run_sim
+w1779539825
+8spi_counter.sv
+Fspi_counter.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+o-O0
+!s100 H3b6@Hc3;E7CCXP@SMXGD3
+!s85 0
+!s101 -O0
+vspi_edge_detector
+Z4 Mx1 6 sv_std 3 std
+R1
+IH4DI0TQKI[nAZQH=AG<4E1
+VRSa1WlioIezcDO941`P>`0
+S1
+R2
+w1779512746
+8spi_edge_detector.sv
+Fspi_edge_detector.sv
+L0 1
+R3
+r1
+31
+o-O0
+!s100 g^kRh1n2F5j_7m`Y`;Zci3
+!s85 0
+!s101 -O0
+vspi_shift_register
+R4
+R1
+IBYV:6]K4ESgfK?b18ez5b0
+VZb9;DE>[`zA2``hiZ6Tlc0
+S1
+R2
+w1779512399
+8spi_shift_register.sv
+Fspi_shift_register.sv
+L0 1
+R3
+r1
+31
+o-O0
+!s100 GD9`CNZd@Ukb`_3MYKVnL3
+!s85 0
+!s101 -O0
+vspi_slave_rx
+R4
+R1
+IBozie2n9<BzkHGZgkYZnl2
+VOzX7jnCIZzHoLiM_X[i`L0
+S1
+R2
+w1779512745
+8spi_slave_rx.sv
+Fspi_slave_rx.sv
+L0 1
+R3
+r1
+31
+o-O0
+!s100 I2mJ]zn;<TXYhfb@Z7^eX1
+!s85 0
+!s101 -O0
+vtb_spi_slave_rx
+R4
+R1
+!s100 CUGol>S`Ih^IhimT8K8fL2
+IMV<7mVIi5QWZMRLTOR[7N2
+VP=>aB1F]M<gbD9Jeej[P13
+S1
+R2
+w1779545270
+8tb_spi_slave_rx.sv
+Ftb_spi_slave_rx.sv
+L0 1
+R3
+r1
+!s85 0
+31
+!s101 -O0
+o-O0

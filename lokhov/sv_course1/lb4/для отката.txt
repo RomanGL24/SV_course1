@@ -1,0 +1,33 @@
+мура 
+always_ff @(posedge i_clk, posedge i_reset) begin
+        if (i_reset) begin
+            state <= S0;
+            counter <= 0;
+        end else begin
+            if (counter == COUNTER_MAX - 1) begin
+                counter <= 0;
+                state <= nextstate;
+            end else begin
+                counter <= counter + 1;
+            end
+        end
+    end
+
+мили
+// state register 
+    always_ff @(posedge i_clk, posedge i_reset) begin
+        if (i_reset) begin
+            state <= IDLE;
+            counter <= 0;
+        
+        end else begin
+            if (counter == 0) begin
+                state <= nextstate;
+                if (period > 0) begin
+                    counter <= period - 1;
+                end
+            end else begin
+                counter <= counter - 1;
+            end
+        end
+    end

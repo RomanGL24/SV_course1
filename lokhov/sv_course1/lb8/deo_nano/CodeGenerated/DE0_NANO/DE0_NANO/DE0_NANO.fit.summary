@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Jun 13 18:59:08 2026
+Quartus II Version : 11.0 Build 208 07/03/2011 SP 1 SJ Full Version
+Revision Name : DE0_NANO
+Top-level Entity Name : top_lr7
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 46 / 22,320 ( < 1 % )
+    Total combinational functions : 41 / 22,320 ( < 1 % )
+    Dedicated logic registers : 34 / 22,320 ( < 1 % )
+Total registers : 34
+Total pins : 28 / 154 ( 18 % )
+Total virtual pins : 0
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
